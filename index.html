@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Eu Lhe Amo</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    * {
+      padding: 0;
+      margin: 0;
+    }
+    .nav {
+      padding: 10px;
+      background-color:#ccc ;
+      height: 80px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-around;
+    }
+    .nav h1 {
+      text-align: center;
+      animation: animacao 3s linear infinite;
+      color: #e82929;
+    }
+    a {
+      text-decoration: none;
+      color: black;
+    }
+    @keyframes animacao{
+      50% {
+       transform: scale(1.05);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+    a {
+      animation: animacao2 3s linear infinite;
+    }
+    @keyframes animacao2{
+      0% {
+        transform: rotate(-5deg);
+      }
+      25% {
+        transform: rotate(0deg);
+      }
+      50% {
+        transform: rotate(5deg);
+      }
+      75% {
+        transform: rotate(-5deg);
+      }
+      100% {
+        transform: rotate(2deg);
+      }
+    }
+    img {
+      width: 300px;
+      height: 300px;
+      position: relative;
+      left: 14%;
+      border-radius: 20px;
+    }
+    .footer1 {
+      text-align: center;
+      color: white;;
+    }
+    .footer2 {
+      text-align: center;
+      color: white;
+    }
+    .footer3 {
+      text-align: center;
+      color: white;
+    }
+    body {
+      background-color: #f02020;
+    }
+    footer {
+      font-size: 17px;
+    }
+    .container {
+      border: none;
+      padding: 10px;
+      margin-top: 10px;
+      animation: animacao3 5s linear 0s;
+      transition: all 0.3s;
+    }
+    @keyframes animacao3 {
+      0% {
+        transform: scale(0) rotateX(0deg);
+      }
+      25 {
+        transform: scale(0.25) rotateX(90deg);
+      }
+      50% {
+        transform: scale(0.5)rotateY(90deg);
+      }
+      75% {
+        transform: scale(0.75) rotateX(-180deg);
+      }
+      100% {
+        transform: scale(1) rotateY(-90deg);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <h1>❤️ Eu lhe amo ❤️</h1>
+    <br>
+    <nav>
+      <a href="#foto1">
+        foto  -  1
+      </a>
+      <a href="#foto2">
+        foto  -  2
+      </a>
+      <a href="#foto3">
+        foto  -  3
+      </a
+    </nav>
+  </div>
+  <br><br><div class="container">
+  <img id="foto1"src="imagem1.png" alt="imagem 1"><footer class="footer1">Eu lhe amo em reto</footer><br><br><br><br><br><br><br><br>
+  <img id="foto2" src="imagem2.webp" alt="imagem 2"><footer class="footer2">Eu lhe amo de lado</footer>
+  <br><br><br><br><br><br><br><br>
+  <img src="imagem 3.png" id="foto3" alt="foto 3"><footer class="footer3">E Eu lhe amo te beijando</footer> <br><br></div>
+  <br><br><br><br>
+</body>
+</html>
